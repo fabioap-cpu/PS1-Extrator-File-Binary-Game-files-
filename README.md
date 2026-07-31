@@ -14,7 +14,7 @@ You do not need CMake or any complex build systems. A simple batch script is pro
 
 1. Install [MinGW-w64](https://www.mingw-w64.org/) (GCC for Windows).
 2. Double click the `build.bat` file in the root directory.
-3. The `ps1_c_native.exe` will be generated instantly.
+3. The `PS1_Extractor_File_Binary.exe` will be generated instantly.
 
 ## Credits & Licenses
 * Developed by **fabioap-cpu**

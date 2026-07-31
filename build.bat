@@ -6,5 +6,5 @@ if %errorlevel% neq 0 (
     pause
     exit /b %errorlevel%
 )
-echo Compilation successful! PS1 Extractor File Binary.exe created.
+echo Compilation successful! PS1_Extractor_File_Binary.exe created.
 pause
