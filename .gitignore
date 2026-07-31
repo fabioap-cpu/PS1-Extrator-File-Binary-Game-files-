@@ -1,0 +1,9 @@
+# Compilation artifacts
+*.o
+*.obj
+*.exe
+*.dll
+
+# OS files
+.DS_Store
+Thumbs.db
